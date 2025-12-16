@@ -1,0 +1,10 @@
+{
+    "name": "sb-service",
+    "version": "1.0.0",
+    "description": "СБ-Сервис - системы безопасности",
+    "scripts": {
+      "start": "python server.py",
+      "run": "python run.py",
+      "dev": "python server.py"
+    }
+  }
